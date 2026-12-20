@@ -3,7 +3,7 @@
   "product": "global",
   "environment": "https://account1.enterprisecrmdev.com",
   "workspace": "Account Representative",
-  "updated_at": "2026-12-20T09:27:52.272Z",
+  "updated_at": "2026-12-20T13:06:17.418826Z",
   "features": {
     "G-01": {
       "id": "G-01",
@@ -79,9 +79,9 @@
       "video_path": "assets/v1/global/G-06/demo.mp4",
       "screenshots": [],
       "blocker_reason": null,
-      "how_to_use": "Use the command palette / search bar and the floating AI agent panel (\"Restore AI agent panel\" in the bottom-right corner) alongside listing search inputs (e.g., on /sales/contacts) to find records, navigate views, and run AI-assisted actions.",
-      "context_note": "Recorded in Account 1 (Account Representative workspace). Note: Cmd/Ctrl+K command palette visibility is shown along with the AI agent panel and listing search.",
-      "recorded_at": "2026-12-20T09:20:50.348Z"
+      "how_to_use": "Press Cmd+K (Mac) or Ctrl+K (Windows/Linux) on any page to open the Global Search command palette, which opens with the search input focused. Type at least 2 characters (e.g., \"quote\" or \"opportunities\") to see matching records, pages (navigation), and actions, plus an \"Ask AI\" option that opens an AI conversation for the query. Use the arrow keys to move through results and Enter or click to open a record or navigate to a page; press Escape or Ctrl+K again to close the palette.",
+      "context_note": "Recorded in Account 1 (Account Representative workspace). Cmd/Ctrl+K now opens the Global Search command palette live on Account 1 dev after PR #3167 (fix bound Cmd/Ctrl+K in addition to the original Cmd/Ctrl+/); the demo shows opening with Ctrl+K, searching \"quote\" (Ask AI + records + pages), closing with Escape, reopening with Ctrl+K, searching \"opportunities\" (Ask AI + pages + actions) and navigating to the Opportunities page, then toggling the palette closed with Ctrl+K.",
+      "recorded_at": "2026-12-20T13:06:17.418826Z"
     },
     "G-07": {
       "id": "G-07",
