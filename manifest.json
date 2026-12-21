@@ -3,7 +3,7 @@
   "product": "global",
   "environment": "https://account1.enterprisecrmdev.com",
   "workspace": "Account Representative",
-  "updated_at": "2026-12-20T13:06:17.418826Z",
+  "updated_at": "2026-12-21T11:07:39.568Z",
   "features": {
     "G-01": {
       "id": "G-01",
@@ -290,6 +290,74 @@
       "how_to_use": "Open People (/sales/contacts) and click the New/Create button, then attempt to submit without required fields. Required and unique field constraints defined on the model are validated and enforced server-side before any record is persisted.",
       "context_note": "Recorded in Account 1 (Account Representative workspace); form closed without creating test records.",
       "recorded_at": "2026-12-20T09:27:52.272Z"
+    },
+    "G-38": {
+      "id": "G-38",
+      "title": "Unified People / Contacts Directory & ContactPoints (People Relationships Remodeling)",
+      "module": "Global",
+      "backlog_status": "Merged to dev",
+      "demo_status": "recorded",
+      "video_path": "assets/v1/global/G-38/demo.mp4",
+      "screenshots": [],
+      "blocker_reason": null,
+      "how_to_use": "Open Contacts (/sales/contacts) in Account Representative workspace to browse the unified People directory with All contacts, Customers, and Unaffiliated tabs plus Channel and Consent filters. Click any person (e.g. Ana Reyes) to inspect primary affiliation read projections and first-class ContactPoint records (emails and phones with primary flags and consent).",
+      "context": "Recorded Dec 21, 2026 on Account 1 dev (Account Representative workspace) after CRM People Architecture rollout merged to dev (commit ebf485f; PRs #3192, #3194, #3206, #3225, #3235).",
+      "recorded_at": "2026-12-21T11:07:39.568Z"
+    },
+    "G-39": {
+      "id": "G-39",
+      "title": "Organizations, Affiliations & Person Relationships",
+      "module": "Global",
+      "backlog_status": "Merged to dev",
+      "demo_status": "recorded",
+      "video_path": "assets/v1/global/G-39/demo.mp4",
+      "screenshots": [],
+      "blocker_reason": null,
+      "how_to_use": "Open Organizations (/sales/organizations) to browse the organization directory with organizationTypes, domains, primary contacts, people, and relationship counts. Click an organization (e.g. Cloudflare Inc) to view active/historical Affiliations and Organization relationships, then open a Contact's Relationships tab to view personRelationships and relationshipTypes.",
+      "context": "Recorded Dec 21, 2026 on Account 1 dev (Account Representative workspace; PRs #3194, #3197, #3226, #3235).",
+      "recorded_at": "2026-12-21T11:07:39.568Z"
+    },
+    "G-40": {
+      "id": "G-40",
+      "title": "Identity Resolution, Dedup & Reversible Person Merge",
+      "module": "Global",
+      "backlog_status": "Merged to dev",
+      "demo_status": "blocked",
+      "video_path": null,
+      "screenshots": [
+        "assets/v1/global/G-40/blocked-1.png",
+        "assets/v1/global/G-40/blocked-2.png"
+      ],
+      "blocker_reason": "Backend-only in current dev build: PR #3195 (mergeRecords & sourceIdMappings schemas) and PR #3211 (dedup matching, review queue, merge execution, and reversible undo services) are merged to dev, but no frontend UI screen or merge/dedup controls exist in ui/src yet (neither on /sales/contacts nor under /admin).",
+      "how_to_use": "Once a dedup review queue and merge/unmerge UI is wired to the identityMerge backend services, open the review queue or Contacts action menu to review candidate matches, execute a merge with survivorship, or undo an applied merge from mergeRecords.",
+      "context": "Verified Dec 21, 2026 on Account 1 dev (Account Representative /sales/contacts and Administrator /admin/crm-catalogs) and in thefuturebegins/enterprise ui/src.",
+      "recorded_at": "2026-12-21T11:07:39.568Z"
+    },
+    "G-41": {
+      "id": "G-41",
+      "title": "Dual-Endpoint Auth & Admin Catalog Settings",
+      "module": "Global",
+      "backlog_status": "Merged to dev",
+      "demo_status": "recorded",
+      "video_path": "assets/v1/global/G-41/demo.mp4",
+      "screenshots": [],
+      "blocker_reason": null,
+      "how_to_use": "Sign in as Administrator and open CRM catalogs (/admin/crm-catalogs). Manage the three admin-editable v1 catalogs (Lead statuses, Lead sources, Opportunity stages) with New row, Edit, Move up/down, and Deactivate controls, and inspect the three read-only locked v1 catalogs (Organization types, Relationship types, Deal participant roles).",
+      "context": "Recorded Dec 21, 2026 on Account 1 dev in the Administrator workspace (PRs #3192, #3205, #3223, #3228).",
+      "recorded_at": "2026-12-21T11:07:39.568Z"
+    },
+    "G-42": {
+      "id": "G-42",
+      "title": "Legacy CRM Cutover, Copy-Promote Retirement & Acceptance Suite",
+      "module": "Global",
+      "backlog_status": "Merged to dev",
+      "demo_status": "recorded",
+      "video_path": "assets/v1/global/G-42/demo.mp4",
+      "screenshots": [],
+      "blocker_reason": null,
+      "how_to_use": "Walk through live cutover screens on Account 1 dev: Contacts directory backed by people, Leads qualification showing 'Identity is read from the linked contact and contact points' with legacy copy-promote and duplicated lead identity retired, Lead scoring and Email drafts migrated to people, and Opportunities carrying Buyer Organization/Person and Origin Lead fields. Legacy /api/sales/compat/* routes return 404 (removed in PRs #3261/#3263; verified by crm-w5-acceptance.test.ts).",
+      "context": "Recorded Dec 21, 2026 on Account 1 dev (Account Representative workspace; PRs #3212, #3213, #3215, #3216, #3242, #3244, #3253, #3258, #3261, #3263; commit ebf485f).",
+      "recorded_at": "2026-12-21T11:07:39.568Z"
     }
   }
 }

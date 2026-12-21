@@ -9,7 +9,7 @@
     "toc": true,
     "toc_title": "Global V1 Features",
     "footer": {
-      "left": "Enterprise CRM Global V1 Demo Catalog · Recorded Dec 20, 2026 on account1.enterprisecrmdev.com",
+      "left": "Enterprise CRM Global V1 Demo Catalog · Recorded Dec 20–21, 2026 on account1.enterprisecrmdev.com",
       "right": "seanfuture/enterprise-v1-demos-global"
     }
   },
@@ -19,7 +19,7 @@
       "type": "intro",
       "eyebrow": "Global Product · V1 Done",
       "title": "Enterprise CRM — Global V1 Demo Catalog",
-      "text": "Video demonstrations recorded directly against the real development environment (`account1.enterprisecrmdev.com`) for every Global V1 feature marked **Shipped** or **Merged to dev** in the Enterprise Notion backlog. Excludes `G-38` (status: *Requirements to be provided*). Every item below includes both an embedded H.264 MP4 player and a direct link to the video file.",
+      "text": "Video demonstrations recorded directly against the real development environment (`account1.enterprisecrmdev.com`) for every Global V1 feature marked **Shipped** or **Merged to dev** in the Enterprise Notion backlog, including the Dec 21, 2026 CRM People Architecture rollout (`G-38`–`G-42`). Every recorded item includes both an embedded H.264 MP4 player and a direct link to the video file; blocked items include clear context and screenshots.",
       "notes": [
         {
           "title": "Environment",
@@ -31,7 +31,7 @@
         },
         {
           "title": "Recorded",
-          "text": "December 20, 2026 (UTC+7)"
+          "text": "December 20–21, 2026 (UTC+7)"
         },
         {
           "title": "Asset Manifest",
@@ -47,21 +47,21 @@
       "items": [
         {
           "label": "Total V1 Done",
-          "value": "22",
-          "detail": "Shipped + Merged to dev (excludes G-38)",
+          "value": "27",
+          "detail": "Shipped + Merged to dev",
           "tone": "info"
         },
         {
           "label": "Demos Recorded",
-          "value": "22",
+          "value": "26",
           "detail": "1280×720 H.264 MP4 embedded & linked",
           "tone": "ok"
         },
         {
           "label": "Blocked",
-          "value": "0",
-          "detail": "Items requiring unblocking in dev",
-          "tone": "ok"
+          "value": "1",
+          "detail": "G-40 (backend-only; no UI screen yet)",
+          "tone": "warn"
         }
       ]
     },
@@ -501,6 +501,101 @@
             "text": "Watch / MP4",
             "href": "assets/v1/global/G-30/demo.mp4"
           }
+        ],
+        [
+          {
+            "text": "G-38",
+            "href": "#item-g-38"
+          },
+          "Unified People / Contacts Directory & ContactPoints (People Relationships Remodeling)",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "ok"
+          },
+          {
+            "text": "Watch / MP4",
+            "href": "assets/v1/global/G-38/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "G-39",
+            "href": "#item-g-39"
+          },
+          "Organizations, Affiliations & Person Relationships",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "ok"
+          },
+          {
+            "text": "Watch / MP4",
+            "href": "assets/v1/global/G-39/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "G-40",
+            "href": "#item-g-40"
+          },
+          "Identity Resolution, Dedup & Reversible Person Merge",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Blocked",
+            "tone": "warn"
+          },
+          {
+            "text": "Screenshots (no UI yet)",
+            "href": "#item-g-40"
+          }
+        ],
+        [
+          {
+            "text": "G-41",
+            "href": "#item-g-41"
+          },
+          "Dual-Endpoint Auth & Admin Catalog Settings",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "ok"
+          },
+          {
+            "text": "Watch / MP4",
+            "href": "assets/v1/global/G-41/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "G-42",
+            "href": "#item-g-42"
+          },
+          "Legacy CRM Cutover, Copy-Promote Retirement & Acceptance Suite",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "ok"
+          },
+          {
+            "text": "Watch / MP4",
+            "href": "assets/v1/global/G-42/demo.mp4"
+          }
         ]
       ]
     },
@@ -897,6 +992,103 @@
           "type": "video",
           "src": "assets/v1/global/G-30/demo.mp4",
           "caption": "G-30 (Enforce required and unique fields server-side) — Recorded in Account 1 dev environment (1280×720 H.264 MP4). [Open / download video](assets/v1/global/G-30/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "id": "item-g-38",
+      "type": "media",
+      "number": "G-38",
+      "eyebrow": "Global V1 · Merged to dev",
+      "title": "G-38: Unified People / Contacts Directory & ContactPoints (People Relationships Remodeling)",
+      "toc_label": "G-38 — Unified People / Contacts Directory & ContactPoints",
+      "text": "**Backlog status:** Merged to dev · **Demo status:** Recorded — **How to use:** Open Contacts (`/sales/contacts`) in Account Representative workspace to browse the unified `people` directory with `All contacts`, `Customers`, and `Unaffiliated` tabs plus `Channel` and `Consent` filters. Click a contact (e.g. Ana Reyes) to inspect primary affiliation read projections and first-class `ContactPoint` records (emails and phones with primary flags and consent). — **Context:** Recorded Dec 21, 2026 on Account 1 dev (Account Representative workspace; PRs #3192, #3194, #3206, #3225, #3235; commit `ebf485f`). — **Direct video link:** [Open / download G-38 demo MP4](assets/v1/global/G-38/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/global/G-38/demo.mp4",
+          "caption": "G-38 (Unified People / Contacts Directory & ContactPoints) — Recorded in Account 1 dev environment (1280×720 H.264 MP4). [Open / download video](assets/v1/global/G-38/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "id": "item-g-39",
+      "type": "media",
+      "number": "G-39",
+      "eyebrow": "Global V1 · Merged to dev",
+      "title": "G-39: Organizations, Affiliations & Person Relationships",
+      "toc_label": "G-39 — Organizations, Affiliations & Person Relationships",
+      "text": "**Backlog status:** Merged to dev · **Demo status:** Recorded — **How to use:** Open Organizations (`/sales/organizations`) to browse the organization directory with `organizationTypes`, domains, primary contacts, people, and relationship counts. Click an organization (e.g. Cloudflare Inc) to view active/historical `Affiliations` and `Organization relationships`, then open a Contact's `Relationships` tab to view `personRelationships` and `relationshipTypes`. — **Context:** Recorded Dec 21, 2026 on Account 1 dev (Account Representative workspace; PRs #3194, #3197, #3226, #3235). — **Direct video link:** [Open / download G-39 demo MP4](assets/v1/global/G-39/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/global/G-39/demo.mp4",
+          "caption": "G-39 (Organizations, Affiliations & Person Relationships) — Recorded in Account 1 dev environment (1280×720 H.264 MP4). [Open / download video](assets/v1/global/G-39/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "id": "item-g-40",
+      "type": "media",
+      "number": "G-40",
+      "eyebrow": "Global V1 · Merged to dev · Blocked",
+      "title": "G-40: Identity Resolution, Dedup & Reversible Person Merge",
+      "toc_label": "G-40 — Identity Resolution, Dedup & Reversible Person Merge (Blocked)",
+      "text": "**Backlog status:** Merged to dev · **Demo status:** Blocked — **Blocker reason:** Backend schemas (`mergeRecords`, `sourceIdMappings` in PR #3195) and dedup/review-queue/merge/undo services (`identity-merge-service.ts`, `review-queue-service.ts`, `merge-execution-service.ts`, `undo-merge-service.ts` in PR #3211) are merged to `dev`, but **no frontend UI screen or merge/dedup action exists in `ui/src` yet** (neither on `/sales/contacts` nor under `/admin`). — **Context:** Verified Dec 21, 2026 on Account 1 dev across Account Representative (`/sales/contacts`, showing duplicate-named contacts with no merge controls) and Administrator (`/admin/crm-catalogs`).",
+      "columns": 2,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "image",
+          "src": "assets/v1/global/G-40/blocked-1.png",
+          "alt": "G-40 blocker screenshot 1 — Contacts directory without dedup/merge UI",
+          "caption": "Account Representative /sales/contacts — duplicate-named contacts visible, no dedup review queue or merge controls in UI yet."
+        },
+        {
+          "type": "image",
+          "src": "assets/v1/global/G-40/blocked-2.png",
+          "alt": "G-40 blocker screenshot 2 — Admin CRM catalogs without identity merge screen",
+          "caption": "Administrator /admin/crm-catalogs — no Identity Resolution or Merge Review Queue screen mounted in Admin navigation yet."
+        }
+      ]
+    },
+    {
+      "id": "item-g-41",
+      "type": "media",
+      "number": "G-41",
+      "eyebrow": "Global V1 · Merged to dev",
+      "title": "G-41: Dual-Endpoint Auth & Admin Catalog Settings",
+      "toc_label": "G-41 — Dual-Endpoint Auth & Admin Catalog Settings",
+      "text": "**Backlog status:** Merged to dev · **Demo status:** Recorded — **How to use:** Sign in as Administrator and open CRM catalogs (`/admin/crm-catalogs`). Manage the three admin-editable v1 catalogs (`Lead statuses`, `Lead sources`, `Opportunity stages`) with `New row`, `Edit`, `Move up/down`, and `Deactivate` actions, and inspect the three read-only locked v1 catalogs (`Organization types`, `Relationship types`, `Deal participant roles`). — **Context:** Recorded Dec 21, 2026 on Account 1 dev in the Administrator workspace (PRs #3192, #3205, #3223, #3228). — **Direct video link:** [Open / download G-41 demo MP4](assets/v1/global/G-41/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/global/G-41/demo.mp4",
+          "caption": "G-41 (Dual-Endpoint Auth & Admin Catalog Settings) — Recorded in Account 1 dev environment (Administrator workspace, 1280×720 H.264 MP4). [Open / download video](assets/v1/global/G-41/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "id": "item-g-42",
+      "type": "media",
+      "number": "G-42",
+      "eyebrow": "Global V1 · Merged to dev",
+      "title": "G-42: Legacy CRM Cutover, Copy-Promote Retirement & Acceptance Suite",
+      "toc_label": "G-42 — Legacy CRM Cutover, Copy-Promote Retirement & Acceptance Suite",
+      "text": "**Backlog status:** Merged to dev · **Demo status:** Recorded — **How to use:** Walk through live cutover proof on Account 1 dev: Contacts directory backed by `people`, Leads qualification displaying *\"Identity is read from the linked contact and contact points\"* with copy-promote and duplicated lead identity retired, Lead scoring and Email drafts migrated to `people`, and Opportunities exposing Buyer Organization/Person and Origin Lead fields. Verified `/api/sales/compat/*` returns HTTP 404 (legacy compat modules removed in PRs #3261/#3263; backfill migrations & `crm-w5-acceptance.test.ts` merged). — **Context:** Recorded Dec 21, 2026 on Account 1 dev (Account Representative workspace; PRs #3212, #3213, #3215, #3216, #3242, #3244, #3253, #3258, #3261, #3263; commit `ebf485f`). — **Direct video link:** [Open / download G-42 demo MP4](assets/v1/global/G-42/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/global/G-42/demo.mp4",
+          "caption": "G-42 (Legacy CRM Cutover, Copy-Promote Retirement & Acceptance Suite) — Recorded in Account 1 dev environment (1280×720 H.264 MP4). [Open / download video](assets/v1/global/G-42/demo.mp4)"
         }
       ]
     }
