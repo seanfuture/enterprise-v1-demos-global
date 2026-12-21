@@ -60,7 +60,7 @@
         {
           "label": "Blocked",
           "value": "1",
-          "detail": "G-40 (backend-only; no UI screen yet)",
+          "detail": "G-40 (merge UI live; executing a merge fails with HTTP 409)",
           "tone": "warn"
         }
       ]
@@ -555,7 +555,7 @@
             "tone": "warn"
           },
           {
-            "text": "Screenshots (no UI yet)",
+            "text": "Screenshots (merge fails with 409)",
             "href": "#item-g-40"
           }
         ],
@@ -1038,21 +1038,21 @@
       "eyebrow": "Global V1 · Merged to dev · Blocked",
       "title": "G-40: Identity Resolution, Dedup & Reversible Person Merge",
       "toc_label": "G-40 — Identity Resolution, Dedup & Reversible Person Merge (Blocked)",
-      "text": "**Backlog status:** Merged to dev · **Demo status:** Blocked — **Blocker reason:** Backend schemas (`mergeRecords`, `sourceIdMappings` in PR #3195) and dedup/review-queue/merge/undo services (`identity-merge-service.ts`, `review-queue-service.ts`, `merge-execution-service.ts`, `undo-merge-service.ts` in PR #3211) are merged to `dev`, but **no frontend UI screen or merge/dedup action exists in `ui/src` yet** (neither on `/sales/contacts` nor under `/admin`). — **Context:** Verified Dec 21, 2026 on Account 1 dev across Account Representative (`/sales/contacts`, showing duplicate-named contacts with no merge controls) and Administrator (`/admin/crm-catalogs`).",
+      "text": "**Backlog status:** Merged to dev · **Demo status:** Blocked — **Blocker reason:** PR #3273 (`b6b5386`) added the Merge & Duplicates UI at `/sales/contacts/merge`, and navigation from Contacts/sidebar, `Find duplicates`, manual pair compare, and the side-by-side field/related-record preview all work. **Executing a merge fails on Account 1 dev:** `POST /api/sales/identity-merge/merge` returns HTTP 409 *\"A record with the same unique key already exists\"* for both duplicate pairs tried (the two Jane Diaz records, with either survivor, and the two Billing Unknown records). No merge is recorded, so Merge history stays empty and the reversible unmerge cannot be demonstrated. — **How to use (once the merge succeeds):** Open Contacts → `Merge and duplicates` (`/sales/contacts/merge`). Click `Find duplicates`, or pick two people and click `Compare selected people`, review the preview and choose the survivor, then (Administrator) click `Merge people`. Applied merges appear under `Merge history` with `Unmerge` to restore the merged person. — **Context:** Re-verified Dec 21, 2026 on Account 1 dev (Administrator workspace; reps only see `Request merge`). Account 1 left unchanged: 13 contacts, merge history empty, review queue empty.",
       "columns": 2,
       "ratio": "16/9",
       "items": [
         {
           "type": "image",
           "src": "assets/v1/global/G-40/blocked-1.png",
-          "alt": "G-40 blocker screenshot 1 — Contacts directory without dedup/merge UI",
-          "caption": "Account Representative /sales/contacts — duplicate-named contacts visible, no dedup review queue or merge controls in UI yet."
+          "alt": "G-40 merge preview of two Jane Diaz contacts",
+          "caption": "Administrator /sales/contacts/merge — manual pair compare of the two Jane Diaz contacts with side-by-side fields, contact points, affiliations, relationships, and deals."
         },
         {
           "type": "image",
           "src": "assets/v1/global/G-40/blocked-2.png",
-          "alt": "G-40 blocker screenshot 2 — Admin CRM catalogs without identity merge screen",
-          "caption": "Administrator /admin/crm-catalogs — no Identity Resolution or Merge Review Queue screen mounted in Admin navigation yet."
+          "alt": "G-40 merge fails with unique key error",
+          "caption": "After confirming Merge people: \"Merge tools could not finish — A record with the same unique key already exists\" (HTTP 409). Merge history remains empty."
         }
       ]
     },
