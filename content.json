@@ -53,15 +53,15 @@
         },
         {
           "label": "Demos Recorded",
-          "value": "26",
+          "value": "27",
           "detail": "1280×720 H.264 MP4 embedded & linked",
           "tone": "ok"
         },
         {
           "label": "Blocked",
-          "value": "1",
-          "detail": "G-40 (merge UI live; executing a merge fails with HTTP 409)",
-          "tone": "warn"
+          "value": "0",
+          "detail": "No blocked items",
+          "tone": "ok"
         }
       ]
     },
@@ -551,12 +551,12 @@
             "tone": "info"
           },
           {
-            "text": "Blocked",
-            "tone": "warn"
+            "text": "Recorded",
+            "tone": "ok"
           },
           {
-            "text": "Screenshots (merge fails with 409)",
-            "href": "#item-g-40"
+            "text": "Watch / MP4",
+            "href": "assets/v1/global/G-40/demo.mp4"
           }
         ],
         [
@@ -1035,24 +1035,17 @@
       "id": "item-g-40",
       "type": "media",
       "number": "G-40",
-      "eyebrow": "Global V1 · Merged to dev · Blocked",
+      "eyebrow": "Global V1 · Merged to dev",
       "title": "G-40: Identity Resolution, Dedup & Reversible Person Merge",
       "toc_label": "G-40 — Identity Resolution, Dedup & Reversible Person Merge (Blocked)",
-      "text": "**Backlog status:** Merged to dev · **Demo status:** Blocked — **Blocker reason:** PR #3273 (`b6b5386`) added the Merge & Duplicates UI at `/sales/contacts/merge`, and navigation from Contacts/sidebar, `Find duplicates`, manual pair compare, and the side-by-side field/related-record preview all work. **Executing a merge fails on Account 1 dev:** `POST /api/sales/identity-merge/merge` returns HTTP 409 *\"A record with the same unique key already exists\"* for both duplicate pairs tried (the two Jane Diaz records, with either survivor, and the two Billing Unknown records). No merge is recorded, so Merge history stays empty and the reversible unmerge cannot be demonstrated. — **How to use (once the merge succeeds):** Open Contacts → `Merge and duplicates` (`/sales/contacts/merge`). Click `Find duplicates`, or pick two people and click `Compare selected people`, review the preview and choose the survivor, then (Administrator) click `Merge people`. Applied merges appear under `Merge history` with `Unmerge` to restore the merged person. — **Context:** Re-verified Dec 21, 2026 on Account 1 dev (Administrator workspace; reps only see `Request merge`). Account 1 left unchanged: 13 contacts, merge history empty, review queue empty.",
-      "columns": 2,
+      "text": "**Backlog status:** Merged to dev · **Demo status:** Recorded — **How to use:** Open Contacts and click `Merge and duplicates` (also in the Sales sidebar) to open `/sales/contacts/merge`. Click `Find duplicates` to run duplicate matching. If no auto-candidates exist, choose a `First person` and `Second person` (here the two Jane Diaz contacts) and click `Compare selected people` to see the side-by-side preview of fields, contact points, affiliations, relationships, and deals, then choose which person to keep. As Administrator, click `Merge people` and confirm. The applied merge appears under `Merge history`; click `Unmerge` and confirm to restore the merged person and their related records. — **Context:** Recorded Dec 21, 2026 on Account 1 dev in the Administrator workspace after PR #3277 (`adc5cfe6`) fixed the merge HTTP 409 (merge and undo both returned HTTP 200). Contacts went from 13 to 12 after the merge and back to all 13 after unmerge. Reps can request a merge, but only Administrators can execute and unmerge. — **Direct video link:** [Open / download G-40 demo MP4](assets/v1/global/G-40/demo.mp4)",
+      "columns": 1,
       "ratio": "16/9",
       "items": [
         {
-          "type": "image",
-          "src": "assets/v1/global/G-40/blocked-1.png",
-          "alt": "G-40 merge preview of two Jane Diaz contacts",
-          "caption": "Administrator /sales/contacts/merge — manual pair compare of the two Jane Diaz contacts with side-by-side fields, contact points, affiliations, relationships, and deals."
-        },
-        {
-          "type": "image",
-          "src": "assets/v1/global/G-40/blocked-2.png",
-          "alt": "G-40 merge fails with unique key error",
-          "caption": "After confirming Merge people: \"Merge tools could not finish — A record with the same unique key already exists\" (HTTP 409). Merge history remains empty."
+          "type": "video",
+          "src": "assets/v1/global/G-40/demo.mp4",
+          "caption": "G-40 (Identity Resolution, Dedup & Reversible Person Merge) — Recorded in Account 1 dev environment (Administrator workspace, 1280×720 H.264 MP4). [Open / download video](assets/v1/global/G-40/demo.mp4)"
         }
       ]
     },

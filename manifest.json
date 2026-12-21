@@ -3,7 +3,7 @@
   "product": "global",
   "environment": "https://account1.enterprisecrmdev.com",
   "workspace": "Account Representative",
-  "updated_at": "2026-12-21T14:45:33.831Z",
+  "updated_at": "2026-12-21T15:26:10.460Z",
   "features": {
     "G-01": {
       "id": "G-01",
@@ -322,16 +322,13 @@
       "title": "Identity Resolution, Dedup & Reversible Person Merge",
       "module": "Global",
       "backlog_status": "Merged to dev",
-      "demo_status": "blocked",
-      "video_path": null,
-      "screenshots": [
-        "assets/v1/global/G-40/blocked-1.png",
-        "assets/v1/global/G-40/blocked-2.png"
-      ],
-      "blocker_reason": "PR #3273 (b6b5386) added the Merge & Duplicates UI at /sales/contacts/merge, and navigation, Find duplicates, manual pair compare, and the side-by-side merge preview all work. Executing a merge fails on Account 1 dev: POST /api/sales/identity-merge/merge returns HTTP 409 \"A record with the same unique key already exists\" for both duplicate pairs tried (the two Jane Diaz records, with either survivor, and the two Billing Unknown records). No merge is recorded, so Merge History stays empty and the reversible unmerge cannot be demonstrated. Reps only get \"Request merge\"; executing a merge and unmerging require Administrator.",
-      "how_to_use": "Open Contacts and click Merge and duplicates (/sales/contacts/merge), or use the sidebar link. Click Find duplicates to run duplicate matching. If no auto-candidates exist, choose a First person and Second person and click Compare selected people to see the side-by-side field and related-record preview, then choose which person to keep. An Administrator clicks Merge people and confirms. Applied merges appear under Merge history with an Unmerge button that restores the merged person.",
-      "context": "Re-verified Dec 21, 2026 ~9:45 PM ICT on Account 1 dev in the Administrator workspace after PR #3273 deployed. Account 1 left unchanged: 13 contacts, merge history empty, review queue empty.",
-      "recorded_at": "2026-12-21T14:45:33.831Z"
+      "demo_status": "recorded",
+      "video_path": "assets/v1/global/G-40/demo.mp4",
+      "screenshots": [],
+      "blocker_reason": null,
+      "how_to_use": "Open Contacts and click Merge and duplicates (also in the Sales sidebar) to open /sales/contacts/merge. Click Find duplicates to run duplicate matching. If no auto-candidates exist, choose a First person and Second person (for example the two Jane Diaz contacts) and click Compare selected people to see the side-by-side field and related-record preview, then choose which person to keep. An Administrator clicks Merge people and confirms. The applied merge appears under Merge history; click Unmerge and confirm to restore the merged person and their related records.",
+      "context": "Recorded Dec 21, 2026 ~10:25 PM ICT on Account 1 dev in the Administrator workspace after PR #3277 (adc5cfe6) fixed the merge HTTP 409. Merge and undo both returned HTTP 200. Contacts dropped from 13 to 12 after the merge and returned to all 13 after unmerge. Reps can request a merge but only Administrators can execute and unmerge.",
+      "recorded_at": "2026-12-21T15:26:10.460Z"
     },
     "G-41": {
       "id": "G-41",
