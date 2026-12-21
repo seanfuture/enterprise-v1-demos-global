@@ -1037,7 +1037,7 @@
       "number": "G-40",
       "eyebrow": "Global V1 · Merged to dev",
       "title": "G-40: Identity Resolution, Dedup & Reversible Person Merge",
-      "toc_label": "G-40 — Identity Resolution, Dedup & Reversible Person Merge (Blocked)",
+      "toc_label": "G-40 — Identity Resolution, Dedup & Reversible Person Merge",
       "text": "**Backlog status:** Merged to dev · **Demo status:** Recorded — **How to use:** Open Contacts and click `Merge and duplicates` (also in the Sales sidebar) to open `/sales/contacts/merge`. Click `Find duplicates` to run duplicate matching. If no auto-candidates exist, choose a `First person` and `Second person` (here the two Jane Diaz contacts) and click `Compare selected people` to see the side-by-side preview of fields, contact points, affiliations, relationships, and deals, then choose which person to keep. As Administrator, click `Merge people` and confirm. The applied merge appears under `Merge history`; click `Unmerge` and confirm to restore the merged person and their related records. — **Context:** Recorded Dec 21, 2026 on Account 1 dev in the Administrator workspace after PR #3277 (`adc5cfe6`) fixed the merge HTTP 409 (merge and undo both returned HTTP 200). Contacts went from 13 to 12 after the merge and back to all 13 after unmerge. Reps can request a merge, but only Administrators can execute and unmerge. — **Direct video link:** [Open / download G-40 demo MP4](assets/v1/global/G-40/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
